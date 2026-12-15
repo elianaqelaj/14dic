@@ -69,21 +69,23 @@ public class Cinema {
 			System.out.print( biglietto + " ");
 		}
 		
-		System.out.println();// rigo vuoto 
+		System.out.println();// rigo vuoto per lasciare un po' di spazio
 		
 		System.out.print("Zona centrale: ");
 		for(int biglietto : getZonaCentrale()) {
 			System.out.print( biglietto + " ");
 		}
 		
-		System.out.println();// rigo vuoto 
+		System.out.println();// rigo vuoto ...
 		
 		System.out.print("Zona destra: ");
 		for(int biglietto : getZonaDestra()) {
 			System.out.print( biglietto + " ");
 		}
 		
-		System.out.println();// rigo vuoto 
+		System.out.println();// rigo vuoto ...
+		
+		// stampa del riepilogo
 
 		  System.out.println("Assegnati " + getZonaSinistra().size() +" posti a sinistra, " + getZonaCentrale().size() + " posti al centro, " + getZonaDestra().size() + " posti a destra.");   
 	         System.out.println("Totale spettatori: " + getSpettatori());
