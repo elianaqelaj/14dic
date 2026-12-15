@@ -19,7 +19,7 @@ public class Cinema {
 	}// fine metodo getSpettatori()
 	public void setSpettatori(int spettatori){ // metodo setter per i spettatori
 
-		if(spettatori <=0) { // il numero degli spettatori inseriti non deve essere in negativo ne superare il numero di posti disponibile
+		if(spettatori <=0) { // il numero degli spettatori inseriti non deve essere zero in negativo.
 			System.out.println("Errore! Numero inserito non valido");
 		
 		}else if(spettatori > getPosti() ) {
@@ -28,7 +28,7 @@ public class Cinema {
 		}else{
 			this.spettatori = spettatori;	
 		}
-	}// fine metodo inserisciSpettatori()
+	}// fine metodo setSpettatori()
 	
 	public ArrayList<Integer>getZonaSinistra() { // metodi getter per le tre ArrayList
 		return zonaSinistra;
@@ -63,7 +63,7 @@ public class Cinema {
 		 }// fine ciclo for
 	 }// fine metodo distribuisciBiglietti()
 	 
-	public void stampaBiglietti() {
+	public void stampaBiglietti() { // metodo per stampare i biglietti
 		System.out.print("Zona sinistra: ");
 		for(int biglietto : getZonaSinistra()) {
 			System.out.print( biglietto + " ");
