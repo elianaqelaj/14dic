@@ -30,14 +30,24 @@ public class Cinema {
 		}
 	}// fine metodo setSpettatori()
 	
+	
+	public void setZonaSinistra(int biglietto) {
+		this.zonaSinistra.add(biglietto);
+	}
+	
 	public ArrayList<Integer>getZonaSinistra() { // metodi getter per le tre ArrayList
 		return zonaSinistra;
+	}
+	public void setZonaCentrale(int biglietto) {
+		this.zonaCentrale.add(biglietto);
 	}
 	
 	public ArrayList<Integer>getZonaCentrale() {
 		return zonaCentrale;
 	}
-	
+	public void setZonaDestra(int biglietto) {
+		this.zonaDestra.add(biglietto);
+	}
 	public ArrayList<Integer>getZonaDestra() {
 		return zonaDestra;
 
@@ -48,13 +58,13 @@ public class Cinema {
 		 int zonaCorrente = 1; 
 		 for(int i = 1; i<= getSpettatori(); i++) { // ciclo for per distribuire i biglietti nelle varie zone: 'i' rappresenta il numero di biglietto corrente
 			        if (zonaCorrente == 1) {
-			        	getZonaCentrale().add(i);
+			        	setZonaCentrale(i);
 			            zonaCorrente = 2;
 			        } else if (zonaCorrente == 2) {
-			        	getZonaSinistra().add(i);
+			        	setZonaSinistra(i);
 			            zonaCorrente = 3;
 			        } else if (zonaCorrente == 3) {
-			        	getZonaDestra().add(i);
+			        	setZonaDestra(i);
 			            zonaCorrente = 1;
 			        }
 			  		
